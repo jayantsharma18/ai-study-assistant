@@ -26,7 +26,7 @@ An AI-powered learning companion built using Python, Streamlit and Azure OpenAI.
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   https://github.com/jayantsharma18/ai-study-assistant.git
    ```
 
 2. Open the project folder:
